@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A060913%2C50%3A254EDB%2C100%3A6D8EFF&height=200§ion=header&text=Alexandre%20Oliveira&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SAP%20%26%20Dados%20Mestres%20%20%C2%B7%20%20Python%20%20%C2%B7%20%20SQL%20%20%C2%B7%20%20Desenvolvimento%20Web%20%20%C2%B7%20%20Automa%C3%A7%C3%A3o&descSize=15&descAlignY=56&animation=fadeIn" width="100%" alt="Alexandre Oliveira header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A060913%2C50%3A254EDB%2C100%3A6D8EFF&height=200§ion=header&text=Alexandre%20Oliveira&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SAP%20%26%20Dados%20Mestres%20%C2%B7%20Python%20%C2%B7%20SQL%20%C2%B7%20Web%20%C2%B7%20Automa%C3%A7%C3%A3o&descSize=15&descAlignY=56&animation=fadeIn" width="100%" alt="Alexandre Oliveira header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=22&duration=3000&pause=800&color=FFB020¢er=true&vCenter=true&width=650&lines=SAP+%26+Dados+Mestres+%C2%B7+Python+%C2%B7+SQL;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(CEUNSP);Governan%C3%A7a+de+Dados+(4MDG+%C2%B7+Fiori+%C2%B7+ABAP);Automa%C3%A7%C3%A3o+de+Processos+e+Desenvolvimento+Web;Tecnologia+com+responsabilidade+e+precis%C3%A3o" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=3000&pause=800&color=FFB020¢er=true&vCenter=true&width=650&lines=SAP+%26+Dados+Mestres+%C2%B7+Python+%C2%B7+SQL;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(CEUNSP);Governan%C3%A7a+de+Dados+(4MDG+%C2%B7+Fiori+%C2%B7+ABAP);Automa%C3%A7%C3%A3o+de+Processos+e+Desenvolvimento+Web;Tecnologia+com+responsabilidade+e+precis%C3%A3o" alt="Typing SVG"/>
 
 </div>
 
@@ -76,4 +76,17 @@ I am **Alexandre Oliveira de Assis**, a Computer Science student (CEUNSP), Elect
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](
+![Git](https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+#### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandre-oliveira-de-assis-a356b622b/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alexandreoliveira0515@gmail.com)
+
+</details>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A060913%2C50%3A254EDB%2C100%3A6D8EFF&height=120§ion=footer" width="100%" alt="footer"/>
+
+</div>
