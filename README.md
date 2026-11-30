@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A060913%2C50%3A254EDB%2C100%3A6D8EFF&height=200§ion=header&text=Alexandre%20Oliveira&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SAP%20%26%20Dados%20Mestres%20%C2%B7%20Python%20%C2%B7%20SQL%20%C2%B7%20Web%20%C2%B7%20Automa%C3%A7%C3%A3o&descSize=15&descAlignY=56&animation=fadeIn" width="100%" alt="Alexandre Oliveira header"/>
-
-
-
 </div>
 
 **SAP & Dados Mestres · Python · SQL · Desenvolvimento Web**
