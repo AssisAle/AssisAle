@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A060913%2C50%3A254EDB%2C100%3A6D8EFF&height=200§ion=header&text=Alexandre%20Oliveira&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SAP%20%26%20Dados%20Mestres%20%C2%B7%20Python%20%C2%B7%20SQL%20%C2%B7%20Web%20%C2%B7%20Automa%C3%A7%C3%A3o&descSize=15&descAlignY=56&animation=fadeIn" width="100%" alt="Alexandre Oliveira header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=3000&pause=800&color=FFB020¢er=true&vCenter=true&width=650&lines=SAP+%26+Dados+Mestres+%C2%B7+Python+%C2%B7+SQL;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(CEUNSP);Governan%C3%A7a+de+Dados+(4MDG+%C2%B7+Fiori+%C2%B7+ABAP);Automa%C3%A7%C3%A3o+de+Processos+e+Desenvolvimento+Web;Tecnologia+com+responsabilidade+e+precis%C3%A3o" alt="Typing SVG"/>
+
 
 </div>
 
